@@ -1,0 +1,12 @@
+function login() {
+    var username = prompt("Enter Username:");
+    var password = prompt("Enter Password:");
+
+    if (username === "admin" && password === "1234") {
+        alert("Login Successful!");
+    } else {
+        alert("Invalid Username or Password!");
+    }
+}
+
+login();
